@@ -2,6 +2,10 @@
 
 A small interactive KPI dashboard built with **Plotly** and **Dash**, on my own Strava running data (127 runs, May 2025 to Nov 2026).
 
+**Live: [strava-dash-kpi.onrender.com](https://strava-dash-kpi.onrender.com/)** (free tier, so the first load can take about 30 seconds)
+
+![The dashboard](screenshot.png)
+
 Pick a period (30 / 90 / 365 days or all time) and everything updates through one Dash callback:
 
 - **KPI cards**: distance, runs, average pace, longest run, climbing
