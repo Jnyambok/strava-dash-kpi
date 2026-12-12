@@ -1,3 +1,4 @@
 dash>=3
 pandas
+gunicorn
 pytest
